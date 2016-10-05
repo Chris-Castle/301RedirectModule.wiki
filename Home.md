@@ -9,7 +9,7 @@ Improvements by Chris Adams, Max Slabyak and Mark Wiseman, available at https://
 * Complied against 8.2 dlls
 * Changed Target Framework Version to 4.6.1
 * Added Notifications to Content Editor
-* * If an item is the target of redirects, you can see, manage, and delete them.
-* * If the item is a redirect Url item, you can quickly navigate to the target.
+* - If an item is the target of redirects, you can see, manage, and delete them.
+* - If the item is a redirect Url item, you can quickly navigate to the target.
 * Added a handler to automatically generate redirects as pages are moved.  This is controlled by a setting in the config file.
 
